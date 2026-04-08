@@ -1,11 +1,4 @@
 /* ─────────────────────────────────────────────────────────────────────────
-   Tailwind
-   ──────────────────────────────────────────────────────────────────────── */
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
-/* ─────────────────────────────────────────────────────────────────────────
    Token foundation — @ds-foundation/tokens is the source of truth.
    To change a colour value: edit ds-foundation/packages/tokens/src/ and rebuild.
    ──────────────────────────────────────────────────────────────────────── */
@@ -15,6 +8,13 @@
 /* Dark theme */
 @import "./tokens/rt-dark.css";
 @import "./tokens/bridge-dark.css";
+
+/* ─────────────────────────────────────────────────────────────────────────
+   Tailwind
+   ──────────────────────────────────────────────────────────────────────── */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 /* ─────────────────────────────────────────────────────────────────────────
    Base resets
