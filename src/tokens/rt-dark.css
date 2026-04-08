@@ -1,0 +1,4 @@
+/* RT token foundation — dark theme
+   RT ships dark vars under [data-theme="dark"].
+   A theme sync utility in main.tsx keeps this in sync with ML's .dark class. */
+@import "@ds-foundation/tokens/css/dark";

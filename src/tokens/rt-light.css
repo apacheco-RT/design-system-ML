@@ -1,0 +1,4 @@
+/* RT token foundation — light theme
+   Source of truth: @ds-foundation/tokens v0.2.3
+   Do not override values here. Edit the source at ds-foundation/packages/tokens/src/ */
+@import "@ds-foundation/tokens/css";

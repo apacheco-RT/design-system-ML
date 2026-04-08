@@ -1,0 +1,43 @@
+/* Bridge: @ds-foundation/tokens (--ds-*) → shadcn/ui convention (light)
+   Never reference --ds-* variables outside this file and bridge-dark.css. */
+:root {
+  /* ── Surface ──────────────────────────────────────── */
+  --background:             var(--ds-color-surface-page);
+  --foreground:             var(--ds-color-text-primary);
+  --card:                   var(--ds-color-surface-default);
+  --card-foreground:        var(--ds-color-text-primary);
+  --popover:                var(--ds-color-surface-overlay);
+  --popover-foreground:     var(--ds-color-text-primary);
+
+  /* ── Brand ────────────────────────────────────────── */
+  --primary:                var(--ds-color-brand-primary);
+  --primary-foreground:     var(--ds-color-brand-primary-on);
+  --secondary:              var(--ds-color-surface-sunken);
+  --secondary-foreground:   var(--ds-color-text-primary);
+
+  /* ── Neutral states ───────────────────────────────── */
+  --muted:                  var(--ds-color-surface-sunken);
+  --muted-foreground:       var(--ds-color-text-tertiary);
+  --accent:                 var(--ds-color-brand-primary-subtle);
+  --accent-foreground:      var(--ds-color-brand-primary);
+  --destructive:            var(--ds-color-feedback-error-icon);
+  --destructive-foreground: var(--ds-color-neutral-0);
+
+  /* ── Chrome ───────────────────────────────────────── */
+  --border:                 var(--ds-color-border-default);
+  --input:                  var(--ds-color-border-default);
+  --ring:                   var(--ds-color-border-focus);
+
+  /* ── Layout ───────────────────────────────────────── */
+  --sidebar-bg:             var(--ds-color-layout-sidebar-bg);
+  --header-bg:              var(--ds-color-layout-header-bg);
+  --header-fg:              var(--ds-color-layout-header-fg);
+  --table-header-bg:        var(--ds-color-layout-table-header-bg);
+  --table-header-fg:        var(--ds-color-layout-table-header-fg);
+
+  /* ── Radius (fix sm=0 bug from original ML) ───────── */
+  --radius:                 0.25rem;
+  --radius-sm:              max(0px, calc(var(--radius) - 2px));
+  --radius-md:              var(--radius);
+  --radius-lg:              calc(var(--radius) + 2px);
+}
